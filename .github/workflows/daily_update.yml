@@ -1,0 +1,36 @@
+name: Daily TW Stock 55D High/Low Update
+
+on:
+  schedule:
+    # 台灣時間 週一至週五 15:30 (UTC 07:30)
+    - cron: '30 7 * * 1-5'
+  workflow_dispatch: # 允許隨時在 GitHub 網頁上手動觸發測試
+
+permissions:
+  contents: write # 允許 Action 將更新後的資料 push 回 Repo
+
+jobs:
+  update-market-breadth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily update script
+        run: python scripts/update_daily.py
+
+      - name: Commit and push updated data
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/
+          git diff --staged --quiet || git commit -m "chore: update 55d high/low data $(date +'%Y-%m-%d')"
+          git push
