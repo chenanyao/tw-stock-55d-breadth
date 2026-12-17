@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-17",
+  "high_stocks": [
+    {
+      "code": "2471",
+      "name": "資通",
+      "market": "TWSE",
+      "close": 99.2,
+      "change_pct": -1.78,
+      "volume": 52200560
+    },
+    {
+      "code": "6614",
+      "name": "資拓宏宇",
+      "market": "TWSE",
+      "close": 81.6,
+      "change_pct": 9.97,
+      "volume": 33280094
+    },
+    {
+      "code": "3704",
+      "name": "合勤控",
+      "market": "TWSE",
+      "close": 47.6,
+      "change_pct": 6.85,
+      "volume": 28449216
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "market": "TWSE",
+      "close": 159.5,
+      "change_pct": 5.98,
+      "volume": 16405774
+    },
+    {
+      "code": "6416",
+      "name": "瑞祺電通",
+      "market": "TWSE",
+      "close": 155.5,
+      "change_pct": 5.78,
+      "volume": 10328362
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "TWSE",
+      "close": 4480.0,
+      "change_pct": -0.33,
+      "volume": 7382488
+    },
+    {
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "market": "TPEx",
+      "close": 780.0,
+      "change_pct": -2.86,
+      "volume": 7100810
+    },
+    {
+      "code": "8234",
+      "name": "新漢",
+      "market": "TPEx",
+      "close": 71.3,
+      "change_pct": 9.86,
+      "volume": 5537273
+    },
+    {
+      "code": "6241",
+      "name": "鑫永洋",
+      "market": "TPEx",
+      "close": 25.4,
+      "change_pct": 9.96,
+      "volume": 5331814
+    },
+    {
+      "code": "5490",
+      "name": "同亨",
+      "market": "TPEx",
+      "close": 48.4,
+      "change_pct": 10.0,
+      "volume": 5195656
+    },
+    {
+      "code": "6245",
+      "name": "立端",
+      "market": "TPEx",
+      "close": 128.0,
+      "change_pct": 7.56,
+      "volume": 4971071
+    },
+    {
+      "code": "8415",
+      "name": "大國鋼",
+      "market": "TPEx",
+      "close": 53.6,
+      "change_pct": 5.51,
+      "volume": 4862208
+    },
+    {
+      "code": "3051",
+      "name": "力特",
+      "market": "TWSE",
+      "close": 27.1,
+      "change_pct": 9.94,
+      "volume": 4641956
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "market": "TWSE",
+      "close": 262.0,
+      "change_pct": 9.85,
+      "volume": 4406746
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "TWSE",
+      "close": 297.5,
+      "change_pct": 7.79,
+      "volume": 4349514
+    },
+    {
+      "code": "5258",
+      "name": "虹堡",
+      "market": "TWSE",
+      "close": 51.8,
+      "change_pct": 9.98,
+      "volume": 2801316
+    },
+    {
+      "code": "4105",
+      "name": "東洋",
+      "market": "TPEx",
+      "close": 89.1,
+      "change_pct": 2.3,
+      "volume": 2441983
+    },
+    {
+      "code": "2254",
+      "name": "巨鎧精密-創",
+      "market": "TWSE",
+      "close": 131.0,
+      "change_pct": 1.16,
+      "volume": 2231601
+    },
+    {
+      "code": "3609",
+      "name": "三一東林",
+      "market": "TPEx",
+      "close": 38.85,
+      "change_pct": 1.57,
+      "volume": 2027209
+    },
+    {
+      "code": "6874",
+      "name": "倍力",
+      "market": "TPEx",
+      "close": 87.9,
+      "change_pct": 3.9,
+      "volume": 1891543
+    },
+    {
+      "code": "8272",
+      "name": "全景軟體",
+      "market": "TPEx",
+      "close": 151.0,
+      "change_pct": 9.82,
+      "volume": 1643904
+    },
+    {
+      "code": "1591",
+      "name": "駿吉-KY",
+      "market": "TPEx",
+      "close": 51.7,
+      "change_pct": 9.88,
+      "volume": 1587493
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "market": "TPEx",
+      "close": 100.0,
+      "change_pct": 9.77,
+      "volume": 1362033
+    },
+    {
+      "code": "4571",
+      "name": "鈞興-KY",
+      "market": "TWSE",
+      "close": 183.0,
+      "change_pct": 6.71,
+      "volume": 1344576
+    },
+    {
+      "code": "6910",
+      "name": "德鴻",
+      "market": "TPEx",
+      "close": 27.05,
+      "change_pct": 3.24,
+      "volume": 1098130
+    },
+    {
+      "code": "2939",
+      "name": "永邑-KY",
+      "market": "TWSE",
+      "close": 30.5,
+      "change_pct": 3.57,
+      "volume": 819620
+    },
+    {
+      "code": "1232",
+      "name": "大統益",
+      "market": "TWSE",
+      "close": 178.5,
+      "change_pct": 2.0,
+      "volume": 812524
+    },
+    {
+      "code": "6590",
+      "name": "普鴻",
+      "market": "TPEx",
+      "close": 187.0,
+      "change_pct": 5.06,
+      "volume": 646638
+    },
+    {
+      "code": "6670",
+      "name": "復盛應用",
+      "market": "TWSE",
+      "close": 288.0,
+      "change_pct": 3.04,
+      "volume": 604636
+    },
+    {
+      "code": "8937",
+      "name": "合騏*",
+      "market": "TPEx",
+      "close": 28.15,
+      "change_pct": 2.93,
+      "volume": 596512
+    },
+    {
+      "code": "4198",
+      "name": "欣大健康",
+      "market": "TPEx",
+      "close": 76.6,
+      "change_pct": 9.9,
+      "volume": 549931
+    },
+    {
+      "code": "6922",
+      "name": "宸曜",
+      "market": "TPEx",
+      "close": 234.0,
+      "change_pct": 8.33,
+      "volume": 469876
+    },
+    {
+      "code": "1517",
+      "name": "利奇",
+      "market": "TWSE",
+      "close": 10.0,
+      "change_pct": 0.7,
+      "volume": 428482
+    },
+    {
+      "code": "2849",
+      "name": "安泰銀",
+      "market": "TWSE",
+      "close": 19.0,
+      "change_pct": 9.83,
+      "volume": 339521
+    },
+    {
+      "code": "5403",
+      "name": "中菲",
+      "market": "TPEx",
+      "close": 92.1,
+      "change_pct": 1.77,
+      "volume": 205393
+    },
+    {
+      "code": "3158",
+      "name": "嘉實",
+      "market": "TPEx",
+      "close": 89.2,
+      "change_pct": 2.76,
+      "volume": 57731
+    },
+    {
+      "code": "3130",
+      "name": "一零四",
+      "market": "TWSE",
+      "close": 214.5,
+      "change_pct": 1.66,
+      "volume": 51205
+    },
+    {
+      "code": "3494",
+      "name": "誠研",
+      "market": "TWSE",
+      "close": 7.43,
+      "change_pct": 3.92,
+      "volume": 40957
+    },
+    {
+      "code": "2926",
+      "name": "誠品生活",
+      "market": "TPEx",
+      "close": 30.0,
+      "change_pct": 3.45,
+      "volume": 22190
+    },
+    {
+      "code": "2035",
+      "name": "唐榮",
+      "market": "TPEx",
+      "close": 29.5,
+      "change_pct": 1.72,
+      "volume": 12693
+    }
+  ],
+  "low_stocks": [
+    {
+      "code": "8932",
+      "name": "智通*",
+      "market": "TPEx",
+      "close": 32.7,
+      "change_pct": -2.97,
+      "volume": 30193895
+    },
+    {
+      "code": "2880",
+      "name": "華南金",
+      "market": "TWSE",
+      "close": 38.3,
+      "change_pct": -1.79,
+      "volume": 20860273
+    },
+    {
+      "code": "2845",
+      "name": "遠東銀",
+      "market": "TWSE",
+      "close": 11.4,
+      "change_pct": -0.44,
+      "volume": 17784250
+    },
+    {
+      "code": "5880",
+      "name": "合庫金",
+      "market": "TWSE",
+      "close": 24.45,
+      "change_pct": -1.41,
+      "volume": 15246868
+    },
+    {
+      "code": "2903",
+      "name": "遠百",
+      "market": "TWSE",
+      "close": 18.85,
+      "change_pct": -1.05,
+      "volume": 6000530
+    },
+    {
+      "code": "3040",
+      "name": "遠見",
+      "market": "TWSE",
+      "close": 17.5,
+      "change_pct": -23.58,
+      "volume": 4113295
+    },
+    {
+      "code": "2015",
+      "name": "豐興",
+      "market": "TWSE",
+      "close": 58.8,
+      "change_pct": -2.65,
+      "volume": 2351312
+    },
+    {
+      "code": "9907",
+      "name": "統一實",
+      "market": "TWSE",
+      "close": 12.4,
+      "change_pct": 0.4,
+      "volume": 1000531
+    },
+    {
+      "code": "4552",
+      "name": "力達-KY",
+      "market": "TWSE",
+      "close": 11.15,
+      "change_pct": 0.0,
+      "volume": 482813
+    },
+    {
+      "code": "1410",
+      "name": "南染",
+      "market": "TWSE",
+      "close": 20.0,
+      "change_pct": -0.5,
+      "volume": 452364
+    },
+    {
+      "code": "6496",
+      "name": "科懋",
+      "market": "TPEx",
+      "close": 19.4,
+      "change_pct": -0.26,
+      "volume": 238906
+    },
+    {
+      "code": "8927",
+      "name": "北基",
+      "market": "TPEx",
+      "close": 11.4,
+      "change_pct": 0.0,
+      "volume": 90906
+    },
+    {
+      "code": "7835",
+      "name": "永悅健康-創",
+      "market": "TWSE",
+      "close": 10.9,
+      "change_pct": 1.4,
+      "volume": 89162
+    },
+    {
+      "code": "2916",
+      "name": "滿心",
+      "market": "TPEx",
+      "close": 34.25,
+      "change_pct": 0.74,
+      "volume": 63372
+    },
+    {
+      "code": "4972",
+      "name": "湯石照明",
+      "market": "TPEx",
+      "close": 10.7,
+      "change_pct": -3.6,
+      "volume": 61932
+    },
+    {
+      "code": "5878",
+      "name": "台名",
+      "market": "TPEx",
+      "close": 31.7,
+      "change_pct": 0.79,
+      "volume": 45126
+    },
+    {
+      "code": "2945",
+      "name": "三商家購",
+      "market": "TWSE",
+      "close": 34.5,
+      "change_pct": -0.58,
+      "volume": 41595
+    },
+    {
+      "code": "1472",
+      "name": "三洋實業",
+      "market": "TWSE",
+      "close": 84.0,
+      "change_pct": -1.98,
+      "volume": 31289
+    },
+    {
+      "code": "5364",
+      "name": "力麗店",
+      "market": "TPEx",
+      "close": 6.32,
+      "change_pct": 0.8,
+      "volume": 31124
+    },
+    {
+      "code": "2008",
+      "name": "高興昌",
+      "market": "TWSE",
+      "close": 30.0,
+      "change_pct": 0.0,
+      "volume": 23979
+    },
+    {
+      "code": "5276",
+      "name": "達輝-KY",
+      "market": "TPEx",
+      "close": 15.5,
+      "change_pct": 0.0,
+      "volume": 22000
+    },
+    {
+      "code": "9928",
+      "name": "中視",
+      "market": "TWSE",
+      "close": 10.85,
+      "change_pct": 0.46,
+      "volume": 17698
+    },
+    {
+      "code": "5514",
+      "name": "三豐",
+      "market": "TPEx",
+      "close": 12.5,
+      "change_pct": 0.4,
+      "volume": 15779
+    },
+    {
+      "code": "3531",
+      "name": "先益",
+      "market": "TPEx",
+      "close": 16.05,
+      "change_pct": -0.31,
+      "volume": 14005
+    },
+    {
+      "code": "1470",
+      "name": "大統新創",
+      "market": "TWSE",
+      "close": 24.05,
+      "change_pct": 3.22,
+      "volume": 8087
+    },
+    {
+      "code": "6929",
+      "name": "佑全",
+      "market": "TPEx",
+      "close": 18.8,
+      "change_pct": 0.0,
+      "volume": 8000
+    },
+    {
+      "code": "1435",
+      "name": "中福",
+      "market": "TWSE",
+      "close": 15.0,
+      "change_pct": 0.67,
+      "volume": 5512
+    },
+    {
+      "code": "8921",
+      "name": "沈氏",
+      "market": "TPEx",
+      "close": 12.85,
+      "change_pct": -2.28,
+      "volume": 3052
+    },
+    {
+      "code": "4154",
+      "name": "樂威科-KY",
+      "market": "TPEx",
+      "close": 9.4,
+      "change_pct": -0.32,
+      "volume": 1000
+    },
+    {
+      "code": "4609",
+      "name": "唐鋒",
+      "market": "TPEx",
+      "close": 3.65,
+      "change_pct": -0.82,
+      "volume": 1000
+    }
+  ]
+}
