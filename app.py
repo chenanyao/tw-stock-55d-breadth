@@ -109,12 +109,28 @@ st.divider()
 
 # 3. 建議追蹤標的與當日個股明細表
 st.subheader(f"⭐ {latest_json['date']} 建議追蹤標的與個股明細")
-keyword = st.text_input("🔍 搜尋股票代號或名稱", placeholder="例如：2330 或 台積電")
 
 focus_high = latest_json.get("focus_high", [])
 focus_low = latest_json.get("focus_low", [])
 all_high = latest_json.get("high_stocks", [])
 all_low = latest_json.get("low_stocks", [])
+
+# 收集今日所有出現過的產業別供篩選
+all_industries = sorted({
+    s.get("industry", "未分類")
+    for s in (all_high + all_low)
+    if s.get("industry")
+})
+
+f_col1, f_col2 = st.columns([1, 2])
+with f_col1:
+    keyword = st.text_input("🔍 搜尋股票代號或名稱", placeholder="例如：2330 或 台積電")
+with f_col2:
+    selected_industries = st.multiselect(
+        "🏭 依產業別篩選（可複選，留空顯示全部）",
+        options=all_industries,
+        default=[],
+    )
 
 tab_fh, tab_fl, tab_h, tab_l = st.tabs([
     f"⭐ 強勢追蹤：新高 ∩ 前100大 ({len(focus_high)} 家)",
@@ -126,15 +142,21 @@ tab_fh, tab_fl, tab_h, tab_l = st.tabs([
 
 def render_stock_table(stock_list):
     if not stock_list:
-        st.info("今日無符合條件之個股（若剛更新程式，請至 GitHub Actions 手動執行一次更新）。")
+        st.info("今日無符合條件之個股。")
         return
     tdf = pd.DataFrame(stock_list)
     if keyword:
         tdf = tdf[tdf["code"].str.contains(keyword) | tdf["name"].str.contains(keyword)]
+    if selected_industries and "industry" in tdf.columns:
+        tdf = tdf[tdf["industry"].isin(selected_industries)]
+    if tdf.empty:
+        st.info("篩選條件下無符合個股。")
+        return
     rename_map = {
         "turnover_rank": "成交值排名",
         "code": "代號",
         "name": "名稱",
+        "industry": "產業別",
         "market": "市場",
         "close": "收盤價",
         "change_pct": "漲跌幅(%)",
