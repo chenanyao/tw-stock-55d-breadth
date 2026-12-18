@@ -12,7 +12,7 @@ SUMMARY_PATH = "data/daily_summary.csv"
 LATEST_JSON_PATH = "data/latest_stocks.json"
 STREAMLIT_URL = "https://tw-stock-55d.streamlit.app/"
 WINDOW_DAYS = 55
-KEEP_DAYS = 60  # 保留最近 60 個交易日
+KEEP_DAYS = 60
 
 HEADERS = {
     "User-Agent": (
@@ -22,6 +22,20 @@ HEADERS = {
     )
 }
 COMMON_STOCK_PATTERN = re.compile(r"^[1-9]\d{3}$")
+
+# 證交所與櫃買中心官方產業別代碼對照表
+INDUSTRY_MAP = {
+    "01": "水泥工業", "02": "食品工業", "03": "塑膠工業", "04": "紡織纖維",
+    "05": "電機機械", "06": "電器電纜", "08": "玻璃陶瓷", "09": "造紙工業",
+    "10": "鋼鐵工業", "11": "橡膠工業", "12": "汽車工業", "13": "電子工業",
+    "14": "建材營造", "15": "航運業", "16": "觀光餐旅", "17": "金融保險",
+    "18": "貿易百貨", "19": "綜合", "20": "其他", "21": "化學工業",
+    "22": "生技醫療業", "23": "油電燃氣業", "24": "半導體業", "25": "電腦及週邊設備業",
+    "26": "光電業", "27": "通信網路業", "28": "電子零組件業", "29": "電子通路業",
+    "30": "資訊服務業", "31": "其他電子業", "32": "文化創意業", "33": "農業科技業",
+    "34": "電子商務", "35": "綠能環保", "36": "數位雲端", "37": "運動休閒",
+    "38": "居家生活", "80": "管理股票",
+}
 
 
 def clean_float(val):
@@ -39,6 +53,45 @@ def clean_float(val):
 def clean_int(val):
     f = clean_float(val)
     return int(f) if f is not None else 0
+
+
+def fetch_industry_map() -> dict[str, str]:
+    """從證交所與櫃買中心 OpenAPI 取得個股產業別對照表"""
+    code_to_ind = {}
+
+    # 1. 上市公司基本資料 (TWSE OpenAPI，中文欄名)
+    try:
+        resp = requests.get(
+            "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
+            headers=HEADERS, timeout=20
+        )
+        resp.raise_for_status()
+        for item in resp.json():
+            code = str(item.get("公司代號", "")).strip()
+            ind_code = str(item.get("產業別", "")).strip().zfill(2)
+            if code:
+                code_to_ind[code] = INDUSTRY_MAP.get(ind_code, "其他")
+    except Exception as e:
+        print(f"[TWSE 產業別] 取得失敗: {e}")
+
+    # 2. 上櫃公司基本資料 (TPEx OpenAPI，英文欄名)
+    try:
+        resp = requests.get(
+            "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
+            headers=HEADERS, timeout=20
+        )
+        resp.raise_for_status()
+        for item in resp.json():
+            code = str(item.get("SecuritiesCompanyCode", item.get("公司代號", ""))).strip()
+            raw_ind = str(item.get("Industry", item.get("產業別", ""))).strip()
+            ind_code = raw_ind.zfill(2) if raw_ind.isdigit() else raw_ind
+            if code:
+                code_to_ind[code] = INDUSTRY_MAP.get(ind_code, raw_ind or "其他")
+    except Exception as e:
+        print(f"[TPEx 產業別] 取得失敗: {e}")
+
+    print(f"已載入產業別對照表（共 {len(code_to_ind)} 檔）。")
+    return code_to_ind
 
 
 def fetch_twse_day(target_date: date) -> list[dict]:
@@ -154,7 +207,6 @@ def main():
     today = date.today()
     today_iso = today.isoformat()
 
-    # 嘗試抓取今日資料（若今日尚未存入）
     if today_iso not in df["date"].unique():
         twse_rows = fetch_twse_day(today)
         if twse_rows:
@@ -168,9 +220,8 @@ def main():
             print(f"已更新 {today_iso} 行情（共 {len(new_df)} 檔）。")
         else:
             if os.path.exists(SUMMARY_PATH):
-                print(f"{today_iso} 為休市日或尚未公布盤後資料，改以現有最新交易日重新計算交集。")
+                print(f"{today_iso} 為休市日或尚未公布盤後資料，改以現有最新交易日重新計算。")
 
-    # 取得最新交易日並取近 55 個交易日計算
     all_dates = sorted(df["date"].unique())
     latest_date = all_dates[-1]
     window_dates = all_dates[-WINDOW_DAYS:]
@@ -194,16 +245,18 @@ def main():
     merged = latest_df.merge(stats, on="code", how="inner")
     valid = merged[merged["days_cnt"] >= 40].copy()
 
+    # 貼上官方產業別
+    industry_map = fetch_industry_map()
+    valid["industry"] = valid["code"].map(industry_map).fillna("未分類")
+
     # 計算當日估算成交值（億元）與全市場成交值排名
     valid["turnover"] = valid["close"] * valid["volume"]
     valid["turnover_yi"] = (valid["turnover"] / 1e8).round(2)
     valid["turnover_rank"] = valid["turnover"].rank(ascending=False, method="min").astype(int)
 
-    # 全部 55 日新高／新低（依成交值由大到小排序）
     high_df = valid[valid["high"] >= valid["max_55"]].sort_values("turnover_rank")
     low_df = valid[valid["low"] <= valid["min_55"]].sort_values("turnover_rank")
 
-    # 建議追蹤標的：與當日成交值前 100 名取交集
     focus_high_df = high_df[high_df["turnover_rank"] <= 100].copy()
     focus_low_df = low_df[low_df["turnover_rank"] <= 100].copy()
 
@@ -213,7 +266,6 @@ def main():
     high_pct = round(high_cnt / total_cnt * 100, 2) if total_cnt else 0.0
     low_pct = round(low_cnt / total_cnt * 100, 2) if total_cnt else 0.0
 
-    # 更新 daily_summary.csv
     new_summary = pd.DataFrame([{
         "date": latest_date,
         "total_stocks": total_cnt,
@@ -233,8 +285,7 @@ def main():
 
     summary_df.to_csv(SUMMARY_PATH, index=False)
 
-    # 寫入當日個股明細與交集清單 JSON
-    cols = ["turnover_rank", "code", "name", "market", "close", "change_pct", "turnover_yi", "volume"]
+    cols = ["turnover_rank", "code", "name", "industry", "market", "close", "change_pct", "turnover_yi", "volume"]
     latest_payload = {
         "date": latest_date,
         "focus_high": focus_high_df[cols].fillna(0).to_dict(orient="records"),
@@ -250,12 +301,11 @@ def main():
         f"新低 {low_cnt} 家（前100大交集 {len(focus_low_df)} 家）"
     )
 
-    # 組裝 Telegram 推播（列出前 8 檔交集標的）
     def format_focus_list(df_sub, limit=8):
         if df_sub.empty:
             return "無"
         items = [
-            f"{r['name']}({r['code']}) {r['change_pct']:+.1f}% / {r['turnover_yi']}億"
+            f"[{r['industry']}] {r['name']}({r['code']}) {r['change_pct']:+.1f}% / {r['turnover_yi']}億"
             for _, r in df_sub.head(limit).iterrows()
         ]
         suffix = f" ...等共 {len(df_sub)} 檔" if len(df_sub) > limit else ""
