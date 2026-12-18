@@ -107,32 +107,52 @@ with tab_net:
 
 st.divider()
 
-# 3. 當日個股明細表
-st.subheader(f"📋 {latest_json['date']} 個股明細")
+# 3. 建議追蹤標的與當日個股明細表
+st.subheader(f"⭐ {latest_json['date']} 建議追蹤標的與個股明細")
 keyword = st.text_input("🔍 搜尋股票代號或名稱", placeholder="例如：2330 或 台積電")
 
-tab_h, tab_l = st.tabs([
-    f"🔥 創 55 日新高 ({len(latest_json['high_stocks'])} 家)",
-    f"❄️ 跌 55 日新低 ({len(latest_json['low_stocks'])} 家)",
+focus_high = latest_json.get("focus_high", [])
+focus_low = latest_json.get("focus_low", [])
+all_high = latest_json.get("high_stocks", [])
+all_low = latest_json.get("low_stocks", [])
+
+tab_fh, tab_fl, tab_h, tab_l = st.tabs([
+    f"⭐ 強勢追蹤：新高 ∩ 前100大 ({len(focus_high)} 家)",
+    f"⚠️ 弱勢追蹤：新低 ∩ 前100大 ({len(focus_low)} 家)",
+    f"🔥 全部 55 日新高 ({len(all_high)} 家)",
+    f"❄️ 全部 55 日新低 ({len(all_low)} 家)",
 ])
 
 
 def render_stock_table(stock_list):
     if not stock_list:
-        st.info("今日無符合條件之個股。")
+        st.info("今日無符合條件之個股（若剛更新程式，請至 GitHub Actions 手動執行一次更新）。")
         return
     tdf = pd.DataFrame(stock_list)
     if keyword:
         tdf = tdf[tdf["code"].str.contains(keyword) | tdf["name"].str.contains(keyword)]
-    tdf = tdf.rename(columns={
-        "code": "代號", "name": "名稱", "market": "市場",
-        "close": "收盤價", "change_pct": "漲跌幅(%)", "volume": "成交股數",
-    })
+    rename_map = {
+        "turnover_rank": "成交值排名",
+        "code": "代號",
+        "name": "名稱",
+        "market": "市場",
+        "close": "收盤價",
+        "change_pct": "漲跌幅(%)",
+        "turnover_yi": "成交額(億)",
+        "volume": "成交股數",
+    }
+    tdf = tdf.rename(columns={k: v for k, v in rename_map.items() if k in tdf.columns})
     st.dataframe(tdf, use_container_width=True, hide_index=True)
 
 
+with tab_fh:
+    render_stock_table(focus_high)
+
+with tab_fl:
+    render_stock_table(focus_low)
+
 with tab_h:
-    render_stock_table(latest_json["high_stocks"])
+    render_stock_table(all_high)
 
 with tab_l:
-    render_stock_table(latest_json["low_stocks"])
+    render_stock_table(all_low)
