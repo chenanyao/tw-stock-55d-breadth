@@ -1,0 +1,27 @@
+name: Keep Streamlit App Awake
+
+on:
+  schedule:
+    # 每 8 小時自動巡檢一次（小於 12 小時休眠門檻）
+    - cron: '0 */8 * * *'
+  workflow_dispatch: # 允許隨時手動測試
+
+jobs:
+  wake-up:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Open and wake Streamlit app
+        run: python scripts/wake_app.py
