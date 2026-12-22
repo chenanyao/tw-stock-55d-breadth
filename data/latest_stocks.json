@@ -2,7 +2,18 @@
   "date": "2026-12-22",
   "focus_high": [
     {
-      "turnover_rank": 3,
+      "turnover_rank": 2,
+      "code": "3105",
+      "name": "穩懋",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 575.0,
+      "change_pct": -0.69,
+      "turnover_yi": 412.39,
+      "volume": 71719777
+    },
+    {
+      "turnover_rank": 4,
       "code": "6285",
       "name": "啟碁",
       "industry": "通信網路業",
@@ -13,7 +24,7 @@
       "volume": 75734293
     },
     {
-      "turnover_rank": 5,
+      "turnover_rank": 6,
       "code": "2379",
       "name": "瑞昱",
       "industry": "半導體業",
@@ -24,7 +35,18 @@
       "volume": 20848042
     },
     {
-      "turnover_rank": 11,
+      "turnover_rank": 7,
+      "code": "3529",
+      "name": "力旺",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 4025.0,
+      "change_pct": 5.5,
+      "turnover_yi": 165.86,
+      "volume": 4120685
+    },
+    {
+      "turnover_rank": 13,
       "code": "2049",
       "name": "上銀",
       "industry": "電機機械",
@@ -35,7 +57,7 @@
       "volume": 30390162
     },
     {
-      "turnover_rank": 18,
+      "turnover_rank": 20,
       "code": "2395",
       "name": "研華",
       "industry": "電腦及週邊設備業",
@@ -46,7 +68,7 @@
       "volume": 11608659
     },
     {
-      "turnover_rank": 20,
+      "turnover_rank": 22,
       "code": "7765",
       "name": "中華資安",
       "industry": "數位雲端",
@@ -57,7 +79,7 @@
       "volume": 13664119
     },
     {
-      "turnover_rank": 24,
+      "turnover_rank": 26,
       "code": "6526",
       "name": "達發",
       "industry": "半導體業",
@@ -68,7 +90,18 @@
       "volume": 8445057
     },
     {
-      "turnover_rank": 35,
+      "turnover_rank": 38,
+      "code": "6245",
+      "name": "立端",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 160.0,
+      "change_pct": 3.9,
+      "turnover_yi": 62.94,
+      "volume": 39334672
+    },
+    {
+      "turnover_rank": 47,
       "code": "4576",
       "name": "大銀微系統",
       "industry": "電機機械",
@@ -79,7 +112,7 @@
       "volume": 14649800
     },
     {
-      "turnover_rank": 38,
+      "turnover_rank": 50,
       "code": "5388",
       "name": "中磊",
       "industry": "通信網路業",
@@ -90,7 +123,7 @@
       "volume": 41089807
     },
     {
-      "turnover_rank": 44,
+      "turnover_rank": 56,
       "code": "3704",
       "name": "合勤控",
       "industry": "通信網路業",
@@ -101,7 +134,18 @@
       "volume": 64633319
     },
     {
-      "turnover_rank": 53,
+      "turnover_rank": 58,
+      "code": "6690",
+      "name": "安碁資訊",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 375.0,
+      "change_pct": 2.46,
+      "turnover_yi": 33.99,
+      "volume": 9064336
+    },
+    {
+      "turnover_rank": 66,
       "code": "3029",
       "name": "零壹",
       "industry": "資訊服務業",
@@ -112,7 +156,7 @@
       "volume": 17258253
     },
     {
-      "turnover_rank": 54,
+      "turnover_rank": 67,
       "code": "2471",
       "name": "資通",
       "industry": "資訊服務業",
@@ -123,7 +167,7 @@
       "volume": 28924745
     },
     {
-      "turnover_rank": 58,
+      "turnover_rank": 72,
       "code": "3596",
       "name": "智易",
       "industry": "通信網路業",
@@ -134,64 +178,31 @@
       "volume": 14628930
     },
     {
-      "turnover_rank": 83,
-      "code": "6416",
-      "name": "瑞祺電通",
-      "industry": "通信網路業",
-      "market": "TWSE",
-      "close": 168.5,
-      "change_pct": -0.88,
-      "turnover_yi": 18.2,
-      "volume": 10798909
-    },
-    {
-      "turnover_rank": 87,
-      "code": "4540",
-      "name": "全球傳動",
-      "industry": "電機機械",
-      "market": "TWSE",
-      "close": 67.3,
-      "change_pct": 0.9,
-      "turnover_yi": 15.38,
-      "volume": 22850615
-    },
-    {
-      "turnover_rank": 92,
-      "code": "6166",
-      "name": "凌華",
-      "industry": "電腦及週邊設備業",
-      "market": "TWSE",
-      "close": 135.0,
-      "change_pct": -3.23,
-      "turnover_yi": 14.65,
-      "volume": 10851591
+      "turnover_rank": 79,
+      "code": "3293",
+      "name": "鈊象",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 828.0,
+      "change_pct": -1.31,
+      "turnover_yi": 25.24,
+      "volume": 3048002
     },
     {
       "turnover_rank": 97,
-      "code": "4583",
-      "name": "台灣精銳",
-      "industry": "電機機械",
-      "market": "TWSE",
-      "close": 435.0,
-      "change_pct": 6.36,
-      "turnover_yi": 13.6,
-      "volume": 3126056
-    },
-    {
-      "turnover_rank": 100,
-      "code": "2412",
-      "name": "中華電",
-      "industry": "通信網路業",
-      "market": "TWSE",
-      "close": 172.5,
-      "change_pct": 0.0,
-      "turnover_yi": 12.8,
-      "volume": 7421568
+      "code": "8050",
+      "name": "廣積",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 73.5,
+      "change_pct": 5.6,
+      "turnover_yi": 20.51,
+      "volume": 27899879
     }
   ],
   "focus_low": [
     {
-      "turnover_rank": 28,
+      "turnover_rank": 34,
       "code": "2886",
       "name": "兆豐金",
       "industry": "金融保險",
@@ -202,7 +213,7 @@
       "volume": 159536309
     },
     {
-      "turnover_rank": 32,
+      "turnover_rank": 39,
       "code": "2880",
       "name": "華南金",
       "industry": "金融保險",
@@ -213,7 +224,18 @@
       "volume": 176985444
     },
     {
-      "turnover_rank": 61,
+      "turnover_rank": 46,
+      "code": "6223",
+      "name": "旺矽",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 3295.0,
+      "change_pct": -4.91,
+      "turnover_yi": 49.56,
+      "volume": 1504089
+    },
+    {
+      "turnover_rank": 75,
       "code": "2890",
       "name": "永豐金",
       "industry": "金融保險",
@@ -226,7 +248,18 @@
   ],
   "high_stocks": [
     {
-      "turnover_rank": 3,
+      "turnover_rank": 2,
+      "code": "3105",
+      "name": "穩懋",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 575.0,
+      "change_pct": -0.69,
+      "turnover_yi": 412.39,
+      "volume": 71719777
+    },
+    {
+      "turnover_rank": 4,
       "code": "6285",
       "name": "啟碁",
       "industry": "通信網路業",
@@ -237,7 +270,7 @@
       "volume": 75734293
     },
     {
-      "turnover_rank": 5,
+      "turnover_rank": 6,
       "code": "2379",
       "name": "瑞昱",
       "industry": "半導體業",
@@ -248,7 +281,18 @@
       "volume": 20848042
     },
     {
-      "turnover_rank": 11,
+      "turnover_rank": 7,
+      "code": "3529",
+      "name": "力旺",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 4025.0,
+      "change_pct": 5.5,
+      "turnover_yi": 165.86,
+      "volume": 4120685
+    },
+    {
+      "turnover_rank": 13,
       "code": "2049",
       "name": "上銀",
       "industry": "電機機械",
@@ -259,7 +303,7 @@
       "volume": 30390162
     },
     {
-      "turnover_rank": 18,
+      "turnover_rank": 20,
       "code": "2395",
       "name": "研華",
       "industry": "電腦及週邊設備業",
@@ -270,7 +314,7 @@
       "volume": 11608659
     },
     {
-      "turnover_rank": 20,
+      "turnover_rank": 22,
       "code": "7765",
       "name": "中華資安",
       "industry": "數位雲端",
@@ -281,7 +325,7 @@
       "volume": 13664119
     },
     {
-      "turnover_rank": 24,
+      "turnover_rank": 26,
       "code": "6526",
       "name": "達發",
       "industry": "半導體業",
@@ -292,7 +336,18 @@
       "volume": 8445057
     },
     {
-      "turnover_rank": 35,
+      "turnover_rank": 38,
+      "code": "6245",
+      "name": "立端",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 160.0,
+      "change_pct": 3.9,
+      "turnover_yi": 62.94,
+      "volume": 39334672
+    },
+    {
+      "turnover_rank": 47,
       "code": "4576",
       "name": "大銀微系統",
       "industry": "電機機械",
@@ -303,7 +358,7 @@
       "volume": 14649800
     },
     {
-      "turnover_rank": 38,
+      "turnover_rank": 50,
       "code": "5388",
       "name": "中磊",
       "industry": "通信網路業",
@@ -314,7 +369,7 @@
       "volume": 41089807
     },
     {
-      "turnover_rank": 44,
+      "turnover_rank": 56,
       "code": "3704",
       "name": "合勤控",
       "industry": "通信網路業",
@@ -325,7 +380,18 @@
       "volume": 64633319
     },
     {
-      "turnover_rank": 53,
+      "turnover_rank": 58,
+      "code": "6690",
+      "name": "安碁資訊",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 375.0,
+      "change_pct": 2.46,
+      "turnover_yi": 33.99,
+      "volume": 9064336
+    },
+    {
+      "turnover_rank": 66,
       "code": "3029",
       "name": "零壹",
       "industry": "資訊服務業",
@@ -336,7 +402,7 @@
       "volume": 17258253
     },
     {
-      "turnover_rank": 54,
+      "turnover_rank": 67,
       "code": "2471",
       "name": "資通",
       "industry": "資訊服務業",
@@ -347,7 +413,7 @@
       "volume": 28924745
     },
     {
-      "turnover_rank": 58,
+      "turnover_rank": 72,
       "code": "3596",
       "name": "智易",
       "industry": "通信網路業",
@@ -358,7 +424,29 @@
       "volume": 14628930
     },
     {
-      "turnover_rank": 83,
+      "turnover_rank": 79,
+      "code": "3293",
+      "name": "鈊象",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 828.0,
+      "change_pct": -1.31,
+      "turnover_yi": 25.24,
+      "volume": 3048002
+    },
+    {
+      "turnover_rank": 97,
+      "code": "8050",
+      "name": "廣積",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 73.5,
+      "change_pct": 5.6,
+      "turnover_yi": 20.51,
+      "volume": 27899879
+    },
+    {
+      "turnover_rank": 103,
       "code": "6416",
       "name": "瑞祺電通",
       "industry": "通信網路業",
@@ -369,7 +457,18 @@
       "volume": 10798909
     },
     {
-      "turnover_rank": 87,
+      "turnover_rank": 107,
+      "code": "6199",
+      "name": "天品",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 187.0,
+      "change_pct": 0.0,
+      "turnover_yi": 16.92,
+      "volume": 9050471
+    },
+    {
+      "turnover_rank": 109,
       "code": "4540",
       "name": "全球傳動",
       "industry": "電機機械",
@@ -380,7 +479,18 @@
       "volume": 22850615
     },
     {
-      "turnover_rank": 92,
+      "turnover_rank": 115,
+      "code": "3147",
+      "name": "大綜",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 391.5,
+      "change_pct": 0.38,
+      "turnover_yi": 14.85,
+      "volume": 3792778
+    },
+    {
+      "turnover_rank": 116,
       "code": "6166",
       "name": "凌華",
       "industry": "電腦及週邊設備業",
@@ -391,7 +501,7 @@
       "volume": 10851591
     },
     {
-      "turnover_rank": 97,
+      "turnover_rank": 121,
       "code": "4583",
       "name": "台灣精銳",
       "industry": "電機機械",
@@ -402,7 +512,7 @@
       "volume": 3126056
     },
     {
-      "turnover_rank": 100,
+      "turnover_rank": 126,
       "code": "2412",
       "name": "中華電",
       "industry": "通信網路業",
@@ -413,7 +523,18 @@
       "volume": 7421568
     },
     {
-      "turnover_rank": 108,
+      "turnover_rank": 128,
+      "code": "7714",
+      "name": "創泓科技",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 253.0,
+      "change_pct": 7.66,
+      "turnover_yi": 12.39,
+      "volume": 4895709
+    },
+    {
+      "turnover_rank": 136,
       "code": "6214",
       "name": "精誠",
       "industry": "資訊服務業",
@@ -424,7 +545,40 @@
       "volume": 5134985
     },
     {
-      "turnover_rank": 122,
+      "turnover_rank": 145,
+      "code": "5490",
+      "name": "同亨",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 57.2,
+      "change_pct": 7.92,
+      "turnover_yi": 9.97,
+      "volume": 17436174
+    },
+    {
+      "turnover_rank": 146,
+      "code": "6163",
+      "name": "華電網",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 43.35,
+      "change_pct": -2.14,
+      "turnover_yi": 9.83,
+      "volume": 22673198
+    },
+    {
+      "turnover_rank": 148,
+      "code": "7767",
+      "name": "仁大資訊",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 91.3,
+      "change_pct": -4.9,
+      "turnover_yi": 9.62,
+      "volume": 10535734
+    },
+    {
+      "turnover_rank": 154,
       "code": "2645",
       "name": "長榮航太",
       "industry": "航運業",
@@ -435,7 +589,7 @@
       "volume": 4881795
     },
     {
-      "turnover_rank": 125,
+      "turnover_rank": 157,
       "code": "2548",
       "name": "華固",
       "industry": "建材營造",
@@ -446,7 +600,29 @@
       "volume": 7629655
     },
     {
-      "turnover_rank": 128,
+      "turnover_rank": 158,
+      "code": "3227",
+      "name": "原相",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 209.5,
+      "change_pct": 0.72,
+      "turnover_yi": 8.16,
+      "volume": 3894196
+    },
+    {
+      "turnover_rank": 163,
+      "code": "8234",
+      "name": "新漢",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 80.8,
+      "change_pct": -2.42,
+      "turnover_yi": 7.64,
+      "volume": 9461474
+    },
+    {
+      "turnover_rank": 164,
       "code": "4571",
       "name": "鈞興-KY",
       "industry": "電機機械",
@@ -457,7 +633,7 @@
       "volume": 3721976
     },
     {
-      "turnover_rank": 141,
+      "turnover_rank": 181,
       "code": "6183",
       "name": "關貿",
       "industry": "資訊服務業",
@@ -468,7 +644,18 @@
       "volume": 5019923
     },
     {
-      "turnover_rank": 149,
+      "turnover_rank": 185,
+      "code": "6263",
+      "name": "普萊德",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 218.0,
+      "change_pct": 9.82,
+      "turnover_yi": 5.86,
+      "volume": 2688100
+    },
+    {
+      "turnover_rank": 195,
       "code": "2254",
       "name": "巨鎧精密-創",
       "industry": "汽車工業",
@@ -479,7 +666,7 @@
       "volume": 3822398
     },
     {
-      "turnover_rank": 151,
+      "turnover_rank": 199,
       "code": "1476",
       "name": "儒鴻",
       "industry": "紡織纖維",
@@ -490,7 +677,40 @@
       "volume": 1220253
     },
     {
-      "turnover_rank": 195,
+      "turnover_rank": 214,
+      "code": "6231",
+      "name": "系微",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 269.5,
+      "change_pct": 3.45,
+      "turnover_yi": 4.52,
+      "volume": 1676448
+    },
+    {
+      "turnover_rank": 222,
+      "code": "4147",
+      "name": "中裕",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 69.8,
+      "change_pct": 9.92,
+      "turnover_yi": 4.01,
+      "volume": 5744303
+    },
+    {
+      "turnover_rank": 232,
+      "code": "6752",
+      "name": "叡揚",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 130.0,
+      "change_pct": -2.99,
+      "turnover_yi": 3.63,
+      "volume": 2789105
+    },
+    {
+      "turnover_rank": 266,
       "code": "1229",
       "name": "聯華",
       "industry": "食品工業",
@@ -501,7 +721,18 @@
       "volume": 6348467
     },
     {
-      "turnover_rank": 201,
+      "turnover_rank": 271,
+      "code": "4174",
+      "name": "浩鼎",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 132.5,
+      "change_pct": 9.96,
+      "turnover_yi": 2.64,
+      "volume": 1992033
+    },
+    {
+      "turnover_rank": 274,
       "code": "9939",
       "name": "宏全",
       "industry": "其他",
@@ -512,7 +743,7 @@
       "volume": 1934174
     },
     {
-      "turnover_rank": 206,
+      "turnover_rank": 283,
       "code": "9921",
       "name": "巨大",
       "industry": "運動休閒",
@@ -523,7 +754,7 @@
       "volume": 2636546
     },
     {
-      "turnover_rank": 212,
+      "turnover_rank": 291,
       "code": "2207",
       "name": "和泰車",
       "industry": "汽車工業",
@@ -534,7 +765,40 @@
       "volume": 411690
     },
     {
-      "turnover_rank": 233,
+      "turnover_rank": 295,
+      "code": "8272",
+      "name": "全景軟體",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 200.5,
+      "change_pct": 9.86,
+      "turnover_yi": 2.26,
+      "volume": 1126864
+    },
+    {
+      "turnover_rank": 301,
+      "code": "4561",
+      "name": "健椿",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 51.4,
+      "change_pct": 5.76,
+      "turnover_yi": 2.15,
+      "volume": 4188039
+    },
+    {
+      "turnover_rank": 303,
+      "code": "5403",
+      "name": "中菲",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 111.0,
+      "change_pct": 1.37,
+      "turnover_yi": 2.11,
+      "volume": 1898772
+    },
+    {
+      "turnover_rank": 323,
       "code": "6579",
       "name": "研揚",
       "industry": "電腦及週邊設備業",
@@ -545,7 +809,7 @@
       "volume": 1140066
     },
     {
-      "turnover_rank": 247,
+      "turnover_rank": 340,
       "code": "3059",
       "name": "華晶科",
       "industry": "光電業",
@@ -556,7 +820,117 @@
       "volume": 4601039
     },
     {
-      "turnover_rank": 341,
+      "turnover_rank": 356,
+      "code": "4743",
+      "name": "合一",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 49.1,
+      "change_pct": 0.41,
+      "turnover_yi": 1.58,
+      "volume": 3213502
+    },
+    {
+      "turnover_rank": 367,
+      "code": "5212",
+      "name": "凌網",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 70.4,
+      "change_pct": 10.0,
+      "turnover_yi": 1.37,
+      "volume": 1939791
+    },
+    {
+      "turnover_rank": 382,
+      "code": "6874",
+      "name": "倍力",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 85.9,
+      "change_pct": -6.63,
+      "turnover_yi": 1.26,
+      "volume": 1468779
+    },
+    {
+      "turnover_rank": 388,
+      "code": "4105",
+      "name": "東洋",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 90.1,
+      "change_pct": 0.9,
+      "turnover_yi": 1.22,
+      "volume": 1351203
+    },
+    {
+      "turnover_rank": 400,
+      "code": "7819",
+      "name": "精誠金融",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 53.6,
+      "change_pct": 9.95,
+      "turnover_yi": 1.15,
+      "volume": 2145410
+    },
+    {
+      "turnover_rank": 416,
+      "code": "6590",
+      "name": "普鴻",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 229.0,
+      "change_pct": 2.23,
+      "turnover_yi": 1.03,
+      "volume": 449735
+    },
+    {
+      "turnover_rank": 421,
+      "code": "6865",
+      "name": "偉康科技",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 60.1,
+      "change_pct": 9.87,
+      "turnover_yi": 1.02,
+      "volume": 1693268
+    },
+    {
+      "turnover_rank": 429,
+      "code": "6938",
+      "name": "藍新資訊",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 117.5,
+      "change_pct": 6.82,
+      "turnover_yi": 0.94,
+      "volume": 802008
+    },
+    {
+      "turnover_rank": 457,
+      "code": "6146",
+      "name": "耕興",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 215.5,
+      "change_pct": 0.94,
+      "turnover_yi": 0.83,
+      "volume": 386647
+    },
+    {
+      "turnover_rank": 475,
+      "code": "6186",
+      "name": "新潤",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 30.7,
+      "change_pct": 0.33,
+      "turnover_yi": 0.75,
+      "volume": 2455838
+    },
+    {
+      "turnover_rank": 498,
       "code": "6550",
       "name": "北極星藥業-KY",
       "industry": "生技醫療業",
@@ -567,7 +941,62 @@
       "volume": 3588972
     },
     {
-      "turnover_rank": 523,
+      "turnover_rank": 531,
+      "code": "4162",
+      "name": "智擎",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 58.4,
+      "change_pct": 6.38,
+      "turnover_yi": 0.54,
+      "volume": 919956
+    },
+    {
+      "turnover_rank": 534,
+      "code": "4198",
+      "name": "欣大健康",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 101.5,
+      "change_pct": 9.61,
+      "turnover_yi": 0.53,
+      "volume": 519685
+    },
+    {
+      "turnover_rank": 553,
+      "code": "5410",
+      "name": "國眾",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 36.1,
+      "change_pct": 2.12,
+      "turnover_yi": 0.47,
+      "volume": 1300303
+    },
+    {
+      "turnover_rank": 660,
+      "code": "6898",
+      "name": "程曦資訊",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 73.7,
+      "change_pct": 10.0,
+      "turnover_yi": 0.29,
+      "volume": 387396
+    },
+    {
+      "turnover_rank": 706,
+      "code": "4744",
+      "name": "皇將",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 33.0,
+      "change_pct": 0.3,
+      "turnover_yi": 0.22,
+      "volume": 674742
+    },
+    {
+      "turnover_rank": 816,
       "code": "3130",
       "name": "一零四",
       "industry": "數位雲端",
@@ -578,7 +1007,7 @@
       "volume": 56467
     },
     {
-      "turnover_rank": 527,
+      "turnover_rank": 824,
       "code": "7823",
       "name": "奧義賽博-KY創",
       "industry": "數位雲端",
@@ -589,7 +1018,18 @@
       "volume": 99346
     },
     {
-      "turnover_rank": 552,
+      "turnover_rank": 830,
+      "code": "5489",
+      "name": "彩富",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 46.9,
+      "change_pct": 5.16,
+      "turnover_yi": 0.12,
+      "volume": 252274
+    },
+    {
+      "turnover_rank": 867,
       "code": "2849",
       "name": "安泰銀",
       "industry": "金融保險",
@@ -600,7 +1040,7 @@
       "volume": 505786
     },
     {
-      "turnover_rank": 594,
+      "turnover_rank": 934,
       "code": "6794",
       "name": "向榮生技",
       "industry": "生技醫療業",
@@ -611,7 +1051,7 @@
       "volume": 91886
     },
     {
-      "turnover_rank": 599,
+      "turnover_rank": 943,
       "code": "6142",
       "name": "友勁",
       "industry": "通信網路業",
@@ -622,7 +1062,18 @@
       "volume": 833748
     },
     {
-      "turnover_rank": 613,
+      "turnover_rank": 958,
+      "code": "6910",
+      "name": "德鴻",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 28.4,
+      "change_pct": 4.6,
+      "turnover_yi": 0.07,
+      "volume": 248687
+    },
+    {
+      "turnover_rank": 973,
       "code": "1733",
       "name": "五鼎",
       "industry": "生技醫療業",
@@ -633,7 +1084,7 @@
       "volume": 213455
     },
     {
-      "turnover_rank": 665,
+      "turnover_rank": 1053,
       "code": "1414",
       "name": "東和",
       "industry": "紡織纖維",
@@ -644,7 +1095,7 @@
       "volume": 263593
     },
     {
-      "turnover_rank": 708,
+      "turnover_rank": 1120,
       "code": "1731",
       "name": "美吾華",
       "industry": "生技醫療業",
@@ -653,11 +1104,66 @@
       "change_pct": 0.91,
       "turnover_yi": 0.04,
       "volume": 162221
+    },
+    {
+      "turnover_rank": 1173,
+      "code": "3158",
+      "name": "嘉實",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 90.3,
+      "change_pct": 0.56,
+      "turnover_yi": 0.03,
+      "volume": 31129
+    },
+    {
+      "turnover_rank": 1187,
+      "code": "1294",
+      "name": "漢田生技",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 50.0,
+      "change_pct": 0.2,
+      "turnover_yi": 0.03,
+      "volume": 52112
+    },
+    {
+      "turnover_rank": 1344,
+      "code": "5523",
+      "name": "豐謙",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 36.0,
+      "change_pct": -2.44,
+      "turnover_yi": 0.01,
+      "volume": 37411
+    },
+    {
+      "turnover_rank": 1393,
+      "code": "6767",
+      "name": "台微醫",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 24.8,
+      "change_pct": 9.49,
+      "turnover_yi": 0.01,
+      "volume": 44410
+    },
+    {
+      "turnover_rank": 1459,
+      "code": "4950",
+      "name": "金耘國際",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 16.5,
+      "change_pct": 1.85,
+      "turnover_yi": 0.01,
+      "volume": 50661
     }
   ],
   "low_stocks": [
     {
-      "turnover_rank": 28,
+      "turnover_rank": 34,
       "code": "2886",
       "name": "兆豐金",
       "industry": "金融保險",
@@ -668,7 +1174,7 @@
       "volume": 159536309
     },
     {
-      "turnover_rank": 32,
+      "turnover_rank": 39,
       "code": "2880",
       "name": "華南金",
       "industry": "金融保險",
@@ -679,7 +1185,18 @@
       "volume": 176985444
     },
     {
-      "turnover_rank": 61,
+      "turnover_rank": 46,
+      "code": "6223",
+      "name": "旺矽",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 3295.0,
+      "change_pct": -4.91,
+      "turnover_yi": 49.56,
+      "volume": 1504089
+    },
+    {
+      "turnover_rank": 75,
       "code": "2890",
       "name": "永豐金",
       "industry": "金融保險",
@@ -690,7 +1207,7 @@
       "volume": 82361164
     },
     {
-      "turnover_rank": 144,
+      "turnover_rank": 184,
       "code": "2801",
       "name": "彰銀",
       "industry": "金融保險",
@@ -701,7 +1218,7 @@
       "volume": 25613605
     },
     {
-      "turnover_rank": 215,
+      "turnover_rank": 294,
       "code": "6715",
       "name": "嘉基",
       "industry": "電子零組件業",
@@ -712,7 +1229,29 @@
       "volume": 1154057
     },
     {
-      "turnover_rank": 503,
+      "turnover_rank": 452,
+      "code": "8932",
+      "name": "智通*",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 30.1,
+      "change_pct": -1.95,
+      "turnover_yi": 0.86,
+      "volume": 2857310
+    },
+    {
+      "turnover_rank": 715,
+      "code": "5287",
+      "name": "數字",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 115.5,
+      "change_pct": -0.86,
+      "turnover_yi": 0.22,
+      "volume": 186717
+    },
+    {
+      "turnover_rank": 780,
       "code": "4119",
       "name": "旭富",
       "industry": "生技醫療業",
@@ -723,7 +1262,7 @@
       "volume": 341688
     },
     {
-      "turnover_rank": 837,
+      "turnover_rank": 1366,
       "code": "7835",
       "name": "永悅健康-創",
       "industry": "數位雲端",
@@ -734,7 +1273,95 @@
       "volume": 138232
     },
     {
-      "turnover_rank": 1059,
+      "turnover_rank": 1523,
+      "code": "3531",
+      "name": "先益",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 15.6,
+      "change_pct": -1.27,
+      "turnover_yi": 0.01,
+      "volume": 40631
+    },
+    {
+      "turnover_rank": 1550,
+      "code": "4972",
+      "name": "湯石照明",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 10.65,
+      "change_pct": 0.47,
+      "turnover_yi": 0.01,
+      "volume": 52406
+    },
+    {
+      "turnover_rank": 1620,
+      "code": "6496",
+      "name": "科懋",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 18.6,
+      "change_pct": -3.63,
+      "turnover_yi": 0.0,
+      "volume": 21688
+    },
+    {
+      "turnover_rank": 1675,
+      "code": "6294",
+      "name": "智基",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 21.35,
+      "change_pct": -1.39,
+      "turnover_yi": 0.0,
+      "volume": 14712
+    },
+    {
+      "turnover_rank": 1731,
+      "code": "5364",
+      "name": "力麗店",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 6.24,
+      "change_pct": -0.64,
+      "turnover_yi": 0.0,
+      "volume": 36051
+    },
+    {
+      "turnover_rank": 1737,
+      "code": "6616",
+      "name": "特昇-KY",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 6.34,
+      "change_pct": 0.63,
+      "turnover_yi": 0.0,
+      "volume": 34000
+    },
+    {
+      "turnover_rank": 1763,
+      "code": "6246",
+      "name": "臺龍",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 10.9,
+      "change_pct": -2.68,
+      "turnover_yi": 0.0,
+      "volume": 16008
+    },
+    {
+      "turnover_rank": 1818,
+      "code": "4154",
+      "name": "樂威科-KY",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 9.0,
+      "change_pct": -5.06,
+      "turnover_yi": 0.0,
+      "volume": 12491
+    },
+    {
+      "turnover_rank": 1864,
       "code": "1470",
       "name": "大統新創",
       "industry": "紡織纖維",
@@ -743,6 +1370,17 @@
       "change_pct": -1.1,
       "turnover_yi": 0.0,
       "volume": 3031
+    },
+    {
+      "turnover_rank": 1876,
+      "code": "5514",
+      "name": "三豐",
+      "industry": "其他",
+      "market": "TPEx",
+      "close": 12.4,
+      "change_pct": 0.0,
+      "turnover_yi": 0.0,
+      "volume": 4186
     }
   ]
 }
