@@ -211,40 +211,44 @@ def main():
     today_existing_cnt = len(df[df["date"] == today_iso])
     need_fetch = (today_iso not in df["date"].unique()) or (today_existing_cnt < 1500)
 
-    if need_fetch:
-        if today_existing_cnt > 0:
-            print(f"偵測到 {today_iso} 僅有 {today_existing_cnt} 檔（不完整），準備重新抓取...")
+    # 若今日已有完整資料，直接結束，避免多重備援時段重複執行與推播
+    if not need_fetch:
+        print(f"{today_iso} 已有完整資料（{today_existing_cnt} 檔），略過重複執行與推播。")
+        sys.exit(0)
 
-        twse_rows, tpex_rows = [], []
-        # 最多重試 3 次，避免單次連線逾時
-        for attempt in range(1, 4):
-            if not twse_rows:
-                twse_rows = fetch_twse_day(today)
-            if not tpex_rows:
-                time.sleep(2)
-                tpex_rows = fetch_tpex_day(today)
-            if twse_rows and tpex_rows:
-                break
-            print(f"第 {attempt} 次抓取不完整（TWSE: {len(twse_rows)}, TPEx: {len(tpex_rows)}），等待後重試...")
-            time.sleep(3)
+    if today_existing_cnt > 0:
+        print(f"偵測到 {today_iso} 僅有 {today_existing_cnt} 檔（不完整），準備重新抓取...")
 
-        # 防呆檢查：上市與上櫃都必須抓到資料，且總數需達標
-        if len(twse_rows) >= 800 and len(tpex_rows) >= 600:
-            # 先移除今日舊的（可能不完整的）資料，再寫入完整新資料
-            df = df[df["date"] != today_iso]
-            new_df = pd.DataFrame(twse_rows + tpex_rows)
-            df = pd.concat([df, new_df], ignore_index=True)
-            recent_dates = sorted(df["date"].unique())[-KEEP_DAYS:]
-            df = df[df["date"].isin(recent_dates)].sort_values(["date", "code"]).reset_index(drop=True)
-            df.to_parquet(PARQUET_PATH, index=False)
-            print(f"已完整更新 {today_iso} 行情（TWSE: {len(twse_rows)}, TPEx: {len(tpex_rows)}, 合計 {len(new_df)} 檔）。")
-        elif len(twse_rows) == 0 and len(tpex_rows) == 0:
-            if os.path.exists(SUMMARY_PATH):
-                print(f"{today_iso} 為休市日或尚未公布盤後資料，結束執行。")
-                sys.exit(0)
-        else:
-            print(f"❌ 資料不完整（TWSE: {len(twse_rows)}, TPEx: {len(tpex_rows)}），已略過寫入避免污染資料庫！")
-            sys.exit(1)
+    twse_rows, tpex_rows = [], []
+    # 最多重試 3 次，避免單次連線逾時
+    for attempt in range(1, 4):
+        if not twse_rows:
+            twse_rows = fetch_twse_day(today)
+        if not tpex_rows:
+            time.sleep(2)
+            tpex_rows = fetch_tpex_day(today)
+        if twse_rows and tpex_rows:
+            break
+        print(f"第 {attempt} 次抓取不完整（TWSE: {len(twse_rows)}, TPEx: {len(tpex_rows)}），等待後重試...")
+        time.sleep(3)
+
+    # 防呆檢查：上市與上櫃都必須抓到資料，且總數需達標
+    if len(twse_rows) >= 800 and len(tpex_rows) >= 600:
+        # 先移除今日舊的（可能不完整的）資料，再寫入完整新資料
+        df = df[df["date"] != today_iso]
+        new_df = pd.DataFrame(twse_rows + tpex_rows)
+        df = pd.concat([df, new_df], ignore_index=True)
+        recent_dates = sorted(df["date"].unique())[-KEEP_DAYS:]
+        df = df[df["date"].isin(recent_dates)].sort_values(["date", "code"]).reset_index(drop=True)
+        df.to_parquet(PARQUET_PATH, index=False)
+        print(f"已完整更新 {today_iso} 行情（TWSE: {len(twse_rows)}, TPEx: {len(tpex_rows)}, 合計 {len(new_df)} 檔）。")
+    elif len(twse_rows) == 0 and len(tpex_rows) == 0:
+        if os.path.exists(SUMMARY_PATH):
+            print(f"{today_iso} 為休市日或尚未公布盤後資料，結束執行。")
+            sys.exit(0)
+    else:
+        print(f"❌ 資料不完整（TWSE: {len(twse_rows)}, TPEx: {len(tpex_rows)}），已略過寫入避免污染資料庫！")
+        sys.exit(1)
 
     all_dates = sorted(df["date"].unique())
     latest_date = all_dates[-1]
